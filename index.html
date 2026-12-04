@@ -811,6 +811,69 @@
           grid-template-columns: 1fr;
         }
       }
+
+      :root { --ink:#17201d; --muted:#66716c; --line:#dce2dc; --paper:#f4f6f1; --panel:#fff; --teal:#52745f; --coral:#bc603f; --gold:#c9a64c; --black:#111916; --shadow:0 22px 60px rgba(20,33,27,.12); --lime:#d7ed94; }
+      body { background:var(--paper); letter-spacing:-.012em; }
+      .site-header { padding-inline:max(24px,calc((100vw - 1320px)/2)); min-height:76px; }
+      .brand { letter-spacing:-.035em; } .brand-mark { background:var(--lime); color:var(--ink); border-radius:50%; }
+      .nav-links { gap:8px 16px; } .nav-links a { font-size:.86rem; }
+      .hero,.section,.contact-section { padding-inline:max(24px,calc((100vw - 1320px)/2)); }
+      .hero { max-width:1600px; margin-inline:auto; min-height:min(790px,calc(100vh - 76px)); }
+      .hero-copy { max-width:720px; } .eyebrow { color:var(--teal); letter-spacing:.16em; font-size:.69rem; }
+      h1,h2 { font-family:Georgia,'Times New Roman',serif; letter-spacing:-.055em; }
+      h1 { font-size:clamp(4rem,8vw,7.5rem); line-height:.91; } h2 { font-size:clamp(2.4rem,4.5vw,4.2rem); }
+      .role-line { color:var(--teal); font-size:clamp(1rem,1.7vw,1.2rem); }
+      .intro { color:#55615b; font-size:1.08rem; max-width:58ch; }
+      .button { border-radius:999px; padding-inline:22px; } .button.primary { background:var(--ink); border-color:var(--ink); }
+      .button.secondary { background:transparent; } .editor-preview { border-radius:18px; box-shadow:0 30px 80px rgba(17,25,22,.17); }
+      .profile-photo { aspect-ratio:1/.84; } .preview-topbar { border-color:rgba(255,255,255,.09); }
+      .section { max-width:1600px; margin-inline:auto; } .section-heading { margin-bottom:clamp(30px,4vw,52px); }
+      .trust-strip { padding-inline:max(24px,calc((100vw - 1320px)/2)); background:#fff; } .trust-item { padding:24px 20px; }
+      .demo-section { border-top:0; } .demo-layout { grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr); }
+      .demo-links-panel,.demo-copy,.project-card,.value-card,.testimonial-card,.workflow-step,.detail-panel,.priority-card,.availability-panel { border-radius:16px; }
+      .demo-links-panel { padding:0 30px 30px; overflow:hidden; } .demo-links-panel h3 { margin-top:25px; }
+      .demo-copy { padding:clamp(26px,4vw,42px); } .project-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+      .project-card,.value-card,.testimonial-card,.workflow-step { box-shadow:0 8px 30px rgba(20,33,27,.055); border-color:#e4e8e2; }
+      .project-card { overflow:hidden; } .project-card:hover { transform:translateY(-6px); }
+      .project-content { padding:clamp(22px,3vw,34px); } .request-file-link { align-self:flex-start; margin:0 0 14px; color:var(--teal); font-size:.86rem; font-weight:800; text-underline-offset:3px; } .project-content h3 { font:1.55rem Georgia,'Times New Roman',serif; }
+      .project-description { max-width:64ch; } .sample-note { border-color:var(--coral); }
+      .conversion-section { max-width:none; } .conversion-panel { max-width:1320px; margin-inline:auto; }
+      .skill-list li { border-radius:999px; background:#fff; padding:10px 16px; }
+      .details-grid { max-width:1320px; border-radius:18px; } .contact-section { max-width:none; }
+      .contact-section > * { max-width:640px; } .contact-section address { width:100%; justify-self:end; }
+      .contact-section .button.primary { border-radius:999px; } .nav-toggle { display:none; }
+      .project-thumb,.demo-thumb { position:relative; display:block; width:100%; padding:0; overflow:hidden; border:0; background:#18221d; color:#fff; cursor:pointer; text-align:left; }
+      .project-thumb { aspect-ratio:16/9; } .demo-thumb { aspect-ratio:16/8; }
+      .project-thumb img,.demo-thumb img { display:block; width:100%; height:100%; object-fit:cover; transition:transform 450ms cubic-bezier(.2,.7,.2,1); }
+      .project-thumb:hover img,.demo-thumb:hover img { transform:scale(1.045); }
+      .thumb-shade { position:absolute; inset:0; background:linear-gradient(180deg,rgba(9,15,12,.03) 20%,rgba(9,15,12,.78) 100%); }
+      .play-badge { position:absolute; left:50%; top:50%; display:grid; width:62px; height:62px; place-items:center; transform:translate(-50%,-50%); padding-left:4px; border:1px solid #ffffffb3; border-radius:50%; background:var(--lime); color:#18221d; font-size:1.15rem; box-shadow:0 8px 25px #0004; transition:transform 180ms ease; }
+      .video-trigger:hover .play-badge { transform:translate(-50%,-50%) scale(1.09); }
+      .thumb-caption { position:absolute; left:22px; right:22px; bottom:18px; display:flex; align-items:end; justify-content:space-between; gap:12px; }
+      .thumb-caption strong { font:clamp(1.1rem,2vw,1.55rem) Georgia,'Times New Roman',serif; } .thumb-caption small { color:#fff; font-size:.78rem; white-space:nowrap; }
+      .video-dialog { width:min(940px,calc(100vw - 28px)); max-width:none; padding:0; border:1px solid #ffffff22; border-radius:16px; background:#101512; color:#fff; box-shadow:0 30px 100px #0008; }
+      .video-dialog::backdrop { background:rgba(8,13,10,.84); backdrop-filter:blur(8px); }
+      .video-dialog-bar { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:14px 18px; }
+      .video-dialog-title { margin:0; font-weight:750; } .video-dialog-close { width:40px; height:40px; border:1px solid #ffffff45; border-radius:50%; background:transparent; color:#fff; cursor:pointer; font-size:1rem; }
+      .video-frame-wrap { aspect-ratio:16/9; background:#000; } .video-frame-wrap iframe,.video-frame-wrap video { width:100%; height:100%; border:0; } .video-frame-wrap video { object-fit:contain; }
+      @keyframes rise-in { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+      .hero-copy > * { animation:rise-in .65s both; } .hero-copy > :nth-child(2) { animation-delay:.08s; } .hero-copy > :nth-child(3) { animation-delay:.15s; } .hero-copy > :nth-child(4) { animation-delay:.22s; } .hero-copy > :nth-child(5) { animation-delay:.3s; }
+      @media(max-width:920px) { .hero { min-height:auto; } .details-grid { margin-inline:24px; } }
+      @media(max-width:700px) {
+        .site-header { align-items:center; flex-direction:row; flex-wrap:wrap; padding:12px 20px; }
+        .nav-toggle { display:grid; gap:5px; width:44px; height:44px; place-content:center; border:1px solid var(--line); border-radius:50%; background:#fff; cursor:pointer; }
+        .nav-toggle span { display:block; width:17px; height:2px; background:var(--ink); }
+        .nav-links { display:none; width:100%; padding:8px 0 12px; flex-direction:column; gap:0; } .nav-links.is-open { display:flex; }
+        .nav-links a { padding:10px 4px; } .hero,.section,.contact-section { padding-inline:20px; }
+        .hero { gap:34px; padding-top:46px; } h1 { font-size:clamp(3.25rem,16vw,5.2rem); }
+        .project-grid { grid-template-columns:1fr; gap:18px; } .button { width:auto; }
+        .hero-actions { align-items:stretch; } .hero-actions .button { flex:1 1 100%; }
+        .trust-strip { padding-inline:20px; } .demo-links-panel { padding:0 20px 24px; }
+        .demo-thumb { margin-inline:-20px; width:calc(100% + 40px); } .details-grid { margin-inline:20px; }
+        .contact-section address { justify-self:stretch; } .thumb-caption { left:16px; right:16px; bottom:14px; }
+        .video-dialog { border-radius:10px; }
+      }
+      @media(prefers-reduced-motion:reduce) { .hero-copy > * { animation:none; } .project-thumb img,.demo-thumb img { transition:none; } }
     </style>
   </head>
   <body>
@@ -819,7 +882,8 @@
         <span class="brand-mark" aria-hidden="true">JM</span>
         <span>Justine Mendoza</span>
       </a>
-      <nav class="nav-links" aria-label="Portfolio sections">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="portfolio-nav" aria-label="Open navigation menu"><span></span><span></span></button>
+      <nav class="nav-links" id="portfolio-nav" aria-label="Portfolio sections">
         <a href="#about">About</a>
         <a href="#demo-reel">Demo Reel</a>
         <a href="#projects">Projects</a>
@@ -945,21 +1009,13 @@
           <div class="demo-links-panel" aria-label="Featured demo reel links">
             <h3>Start Here: Watch the Reel</h3>
             <p>
-              Use the YouTube link to view my work in a dedicated player, or request a
+              Watch the reel here, or request a
               file copy by email. For recruiters and hiring managers, this reel gives
               the fastest overview of my pacing, storytelling, and current editing
               quality.
             </p>
             <div class="button-row">
-              <a
-                class="button primary"
-                href="https://www.youtube.com/watch?v=YLXBmXSvcuE"
-                target="_blank"
-                rel="noopener"
-                aria-label="Open featured demo reel on YouTube"
-              >
-                YouTube Link
-              </a>
+              <button class="button primary video-trigger" type="button" data-video-id="YLXBmXSvcuE" data-video-title="Featured Demo Reel" aria-label="Play featured demo reel">▶ <span>Watch the reel</span></button>
               <a
                 class="button secondary"
                 href="mailto:mendozajustine091@gmail.com?subject=Video%20sample%20request%20-%20Commercial%20Ads"
@@ -997,18 +1053,14 @@
 
         <div class="project-grid">
           <article class="project-card">
-            <div class="link-preview" aria-label="Wedding highlight project links">
-              <h3>Wedding Highlight Video</h3>
-              <p>Open this project through YouTube or request a file copy.</p>
-              <div class="button-row">
-                <a href="https://www.youtube.com/watch?v=H0ArWY6S0nc" target="_blank" rel="noopener">
-                  YouTube Link
-                </a>
-                <a href="mailto:mendozajustine091@gmail.com?subject=Video%20sample%20request%20-%20Wedding%20Highlight">Request File</a>
-              </div>
-            </div>
+            <button class="project-thumb video-trigger" type="button" data-video-src="assets/videos/wedding-highlight-video.mp4" data-video-title="Wedding Highlight Video" aria-label="Play Wedding Highlight Video">
+              <img src="assets/images/wedding-highlight-poster.jpg" alt="" loading="lazy" width="480" height="360">
+              <span class="thumb-shade"></span><span class="play-badge" aria-hidden="true">▶</span>
+              <span class="thumb-caption"><strong>Wedding Highlight Video</strong><small>Play video</small></span>
+            </button>
             <div class="project-content">
               <h3>Wedding Highlight Video</h3>
+              <a class="request-file-link" href="mailto:mendozajustine091@gmail.com?subject=Video%20sample%20request%20-%20Wedding%20Highlight">Request a file copy</a>
               <p class="project-description">
                 Edited a wedding highlight with emotional pacing, clean sequencing, and
                 music-driven structure to keep the story clear and watchable from start
@@ -1032,18 +1084,14 @@
           </article>
 
           <article class="project-card">
-            <div class="link-preview accent" aria-label="Commercial ads project links">
-              <h3>Commercial Ads</h3>
-              <p>Open this project through YouTube or request a file copy.</p>
-              <div class="button-row">
-                <a href="https://www.youtube.com/watch?v=YLXBmXSvcuE" target="_blank" rel="noopener">
-                  YouTube Link
-                </a>
-                <a href="mailto:mendozajustine091@gmail.com?subject=Video%20sample%20request%20-%20Commercial%20Ads">Request File</a>
-              </div>
-            </div>
+            <button class="project-thumb video-trigger" type="button" data-video-id="YLXBmXSvcuE" data-video-title="Commercial Ads" aria-label="Play Commercial Ads">
+              <img src="https://i.ytimg.com/vi/YLXBmXSvcuE/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+              <span class="thumb-shade"></span><span class="play-badge" aria-hidden="true">▶</span>
+              <span class="thumb-caption"><strong>Commercial Ads</strong><small>Play video</small></span>
+            </button>
             <div class="project-content">
               <h3>Commercial Ads</h3>
+              <a class="request-file-link" href="mailto:mendozajustine091@gmail.com?subject=Video%20sample%20request%20-%20Commercial%20Ads">Request a file copy</a>
               <p class="project-description">
                 Shot and edited promotional content with clear visual flow, concise
                 pacing, and product-focused sequencing for online presentation.
@@ -1066,18 +1114,14 @@
           </article>
 
           <article class="project-card">
-            <div class="link-preview warm" aria-label="Social media short video project links">
-              <h3>Social Media Short Video</h3>
-              <p>Open this project through YouTube or request a file copy.</p>
-              <div class="button-row">
-                <a href="https://www.youtube.com/watch?v=VY7pnpxq_xI" target="_blank" rel="noopener">
-                  YouTube Link
-                </a>
-                <a href="mailto:mendozajustine091@gmail.com?subject=Video%20sample%20request%20-%20Social%20Media%20Short">Request File</a>
-              </div>
-            </div>
+            <button class="project-thumb video-trigger" type="button" data-video-src="assets/videos/social-media-short.mp4" data-video-title="Social Media Short Video" aria-label="Play Social Media Short Video">
+              <img src="assets/images/social-media-short-poster.jpg" alt="" loading="lazy" width="480" height="360">
+              <span class="thumb-shade"></span><span class="play-badge" aria-hidden="true">▶</span>
+              <span class="thumb-caption"><strong>Social Media Short Video</strong><small>Play video</small></span>
+            </button>
             <div class="project-content">
               <h3>Social Media Short Video</h3>
+              <a class="request-file-link" href="mailto:mendozajustine091@gmail.com?subject=Video%20sample%20request%20-%20Social%20Media%20Short">Request a file copy</a>
               <p class="project-description">
                 Shot and edited short-form content with a direct hook, tight rhythm,
                 captions, and music timing to support retention and fast message
@@ -1101,18 +1145,14 @@
           </article>
 
           <article class="project-card">
-            <div class="link-preview" aria-label="Business ads project links">
-              <h3>Business Ads</h3>
-              <p>Open this project through YouTube or request a file copy.</p>
-              <div class="button-row">
-                <a href="https://www.youtube.com/watch?v=b9yv8mT8FTo" target="_blank" rel="noopener">
-                  YouTube Link
-                </a>
-                <a href="mailto:mendozajustine091@gmail.com?subject=Video%20sample%20request%20-%20Business%20Ads">Request File</a>
-              </div>
-            </div>
+            <button class="project-thumb video-trigger" type="button" data-video-id="b9yv8mT8FTo" data-video-title="Business Ads" aria-label="Play Business Ads">
+              <img src="https://i.ytimg.com/vi/b9yv8mT8FTo/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+              <span class="thumb-shade"></span><span class="play-badge" aria-hidden="true">▶</span>
+              <span class="thumb-caption"><strong>Business Ads</strong><small>Play video</small></span>
+            </button>
             <div class="project-content">
               <h3>Business Ads</h3>
+              <a class="request-file-link" href="mailto:mendozajustine091@gmail.com?subject=Video%20sample%20request%20-%20Business%20Ads">Request a file copy</a>
               <p class="project-description">
                 Shot and edited a business-focused promotional video with organized
                 structure, steady pacing, and a polished presentation for digital use.
@@ -1284,6 +1324,7 @@
           <li>Social Media Content Creation</li>
           <li>Short-form Video Editing</li>
           <li>Commercial Video Production</li>
+          <li>Long-form YouTube Editing</li>
         </ul>
       </section>
 
@@ -1313,6 +1354,7 @@
               Prepared platform-ready exports with attention to pacing, captions,
               readability, and viewer engagement.
             </li>
+            <li>Edited long-form videos for YouTube from June 2026 to present.</li>
           </ul>
         </article>
 
@@ -1434,6 +1476,56 @@
         </address>
       </section>
     </main>
+    <dialog class="video-dialog" aria-label="Video player">
+      <div class="video-dialog-bar"><p class="video-dialog-title">Video player</p><button class="video-dialog-close" type="button" aria-label="Close video">✕</button></div>
+      <div class="video-frame-wrap"></div>
+    </dialog>
+    <script>
+      (() => {
+        const dialog = document.querySelector('.video-dialog');
+        const frameWrap = dialog.querySelector('.video-frame-wrap');
+        const title = dialog.querySelector('.video-dialog-title');
+        const closeButton = dialog.querySelector('.video-dialog-close');
+        const navToggle = document.querySelector('.nav-toggle');
+        const nav = document.querySelector('.nav-links');
+        function closePlayer() { if (dialog.open) dialog.close(); frameWrap.replaceChildren(); }
+        document.querySelectorAll('.video-trigger').forEach((trigger) => trigger.addEventListener('click', () => {
+          title.textContent = trigger.dataset.videoTitle || 'Video player';
+          let player;
+          if (trigger.dataset.videoSrc) {
+            const video = document.createElement('video');
+            video.src = trigger.dataset.videoSrc;
+            video.controls = true;
+            video.preload = 'metadata';
+            video.playsInline = true;
+            video.poster = trigger.querySelector('img')?.src || '';
+            video.setAttribute('aria-label', title.textContent);
+            player = video;
+          } else {
+            const frame = document.createElement('iframe');
+            frame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(trigger.dataset.videoId)}?autoplay=1&controls=1&rel=0&playsinline=1`;
+            frame.title = title.textContent;
+            frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+            frame.allowFullscreen = true;
+            player = frame;
+          }
+          frameWrap.replaceChildren(player); dialog.showModal(); closeButton.focus();
+          if (player instanceof HTMLVideoElement) player.play().catch(() => {});
+        }));
+        closeButton.addEventListener('click', closePlayer);
+        dialog.addEventListener('click', (event) => { if (event.target === dialog) closePlayer(); });
+        dialog.addEventListener('close', () => frameWrap.replaceChildren());
+        navToggle.addEventListener('click', () => {
+          const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+          navToggle.setAttribute('aria-expanded', String(!expanded));
+          navToggle.setAttribute('aria-label', expanded ? 'Open navigation menu' : 'Close navigation menu');
+          nav.classList.toggle('is-open', !expanded);
+        });
+        nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+          navToggle.setAttribute('aria-expanded', 'false'); navToggle.setAttribute('aria-label', 'Open navigation menu'); nav.classList.remove('is-open');
+        }));
+      })();
+    </script>
   </body>
 </html>
 
