@@ -874,6 +874,13 @@
         .video-dialog { border-radius:10px; }
       }
       @media(prefers-reduced-motion:reduce) { .hero-copy > * { animation:none; } .project-thumb img,.demo-thumb img { transition:none; } }
+      /* Keep the long About heading inside its column beside the copy. */
+      @media (min-width: 921px) {
+        .split-section { grid-template-columns: minmax(0, .76fr) minmax(0, 1fr); }
+      }
+      @media (max-width: 920px) {
+        .split-section { grid-template-columns: 1fr; }
+      }
     </style>
   </head>
   <body>
